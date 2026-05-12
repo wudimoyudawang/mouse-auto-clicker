@@ -1,0 +1,12 @@
+# 忽略所有文件
+/*
+/*/
+
+# 保留连点器相关文件
+!.gitignore
+!README.md
+!鼠标连点器.py
+!dist/
+dist/*
+!dist/鼠标连点器.exe
+!鼠标连点器.spec
